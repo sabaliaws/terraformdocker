@@ -1,7 +1,4 @@
-# welcome to commit. a1
-# welcome to script. 2
-# welcome to script 3
-# welcome to this script.
+
 terraform {
   required_providers {
     aws = {
